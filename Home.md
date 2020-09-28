@@ -6,3 +6,5 @@
 - `amap_service.dart`: 存放所有与地图无直接联系的功能，比如说转换坐标。
 - `map_delegates.dart`: 存放回调类。
 - `models.dart`: 存放模型类。
+
+本wiki将参考官方文档，并结合插件实现来组织wiki。官方文档请参考[Android](https://lbs.amap.com/api/android-sdk/summary), [iOS](https://lbs.amap.com/api/ios-sdk/summary).
