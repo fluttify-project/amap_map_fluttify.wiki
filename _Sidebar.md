@@ -1,6 +1,6 @@
 ## 高德地图
 - [Home](https://github.com/fluttify-project/amap_map_fluttify/wiki)
-## 接口使用
+## 开发指南
 - [初始化](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96)
 - [显示地图](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%9C%B0%E5%9B%BE)
 - [显示定位](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D)
