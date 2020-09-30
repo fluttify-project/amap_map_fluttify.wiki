@@ -2,9 +2,8 @@
 - [Home](https://github.com/fluttify-project/amap_map_fluttify/wiki)
 ## 开发指南
 - 创建工程
-  - 获取Key
-  - 配置工程
-  - 开发注意事项
+  - [获取Key](https://lbs.amap.com/api/android-sdk/guide/create-project/get-key)
+  - [开发注意事项](https://lbs.amap.com/api/android-sdk/guide/create-project/dev-attention)
 - 创建地图
   - [显示地图](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%9C%B0%E5%9B%BE)
   - [显示定位蓝点](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D%E8%93%9D%E7%82%B9)
