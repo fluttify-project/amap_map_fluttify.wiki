@@ -8,7 +8,7 @@
   - [显示地图](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%9C%B0%E5%9B%BE)
   - [显示定位蓝点](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D%E8%93%9D%E7%82%B9)
   - [显示室内地图](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%A4%E5%86%85%E5%9C%B0%E5%9B%BE)
-  - [切换地图图层 TODO](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D)
+  - [切换地图图层](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E5%88%87%E6%8D%A2%E5%9C%B0%E5%9B%BE%E5%9B%BE%E5%B1%82)
   - [使用离线地图 TODO](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D)
   - [显示英文地图 TODO](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D)
   - [自定义地图 TODO](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D)
