@@ -15,7 +15,7 @@
 - 与地图交互
   - [控件交互](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%8E%A7%E4%BB%B6%E4%BA%A4%E4%BA%92)
   - [手势交互](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%89%8B%E5%8A%BF%E4%BA%A4%E4%BA%92)
-  - [调用方法交互 TODO]()
+  - [调用方法交互](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E8%B0%83%E7%94%A8%E6%96%B9%E6%B3%95%E4%BA%A4%E4%BA%92)
   - [地图截屏功能 TODO]()
 - 在地图上绘制
   - [绘制点标记 TODO]()
