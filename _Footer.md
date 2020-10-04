@@ -1,1 +1,1 @@
-[反馈](https://github.com/fluttify-project/amap_map_fluttify/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) · [商业合作](tencent://message/?uin=1187276773&Site=&Menu=yes)
+[反馈](https://github.com/fluttify-project/amap_map_fluttify/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
