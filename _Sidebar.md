@@ -19,7 +19,7 @@
   - [地图截屏功能](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E5%9C%B0%E5%9B%BE%E6%88%AA%E5%B1%8F%E5%8A%9F%E8%83%BD)
 - 在地图上绘制
   - [绘制点标记](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E7%82%B9%E6%A0%87%E8%AE%B0)
-  - [绘制线 TODO]()
+  - [绘制折线 TODO]()
   - [绘制面 TODO]()
   - [绘制热力图 TODO]()
   - [绘制3D模型 TODO]()
