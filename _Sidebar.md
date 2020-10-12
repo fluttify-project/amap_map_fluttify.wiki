@@ -24,7 +24,7 @@
   - [绘制热力图](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E7%83%AD%E5%8A%9B%E5%9B%BE)
   - [绘制3D模型 TODO]()
   - [轨迹纠偏 TODO]()
-  - [点平滑移动 TODO]()
+  - [点平滑移动](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E7%82%B9%E5%B9%B3%E6%BB%91%E7%A7%BB%E5%8A%A8)
   - [绘制海量点图层 TODO]()
 - 获取地图数据
   - [获取POI数据 TODO]()
