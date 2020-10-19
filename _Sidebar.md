@@ -36,7 +36,7 @@
 - 出行路线规划
   - [驾车出行路线规划](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E9%A9%BE%E8%BD%A6%E5%87%BA%E8%A1%8C%E8%B7%AF%E7%BA%BF%E8%A7%84%E5%88%92)
   - [步行出行路线规划](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E6%AD%A5%E8%A1%8C%E5%87%BA%E8%A1%8C%E8%B7%AF%E7%BA%BF%E8%A7%84%E5%88%92)
-  - [公交出行路线规划 TODO]()
+  - [公交出行路线规划](https://github.com/fluttify-project/amap_map_fluttify/wiki/%E5%85%AC%E4%BA%A4%E5%87%BA%E8%A1%8C%E8%B7%AF%E7%BA%BF%E8%A7%84%E5%88%92)
   - [骑行出行路线规划 TODO]()
   - [货车出行路线规划 TODO]()
   - [未来行程路线规划 TODO]()
